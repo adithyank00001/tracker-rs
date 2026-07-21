@@ -1,0 +1,36 @@
+# Reddit search URL for 5ameyamadhu@gmail.com
+# Same URL format Worker 5 uses: multireddit + search.rss + quoted OR query + restrict_sr=1 + t=timeframe + limit=100
+
+## User data (from Supabase)
+Email: 5ameyamadhu@gmail.com (user id eb6bfb2c-3eee-4e7c-be46-474c36cdedac)
+
+Keywords (8):
+- reddit leads
+- find customers reddit
+- reddit marketing
+- reddit lead generation
+- ai lead generation
+- community marketing
+- customer acquisition reddit
+- reddit sales
+
+Subreddits (4, active, not hidden):
+- startups
+- entrepreneur
+- marketing
+- saas
+
+## Search query (as sent to Reddit, with quoted phrases)
+"reddit leads" OR "find customers reddit" OR "reddit marketing" OR "reddit lead generation" OR "ai lead generation" OR "community marketing" OR "customer acquisition reddit" OR "reddit sales"
+
+## URL – Past Week (t=week)
+https://www.reddit.com/r/startups+entrepreneur+marketing+saas/search.rss?q=%22reddit%20leads%22%20OR%20%22find%20customers%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22reddit%20lead%20generation%22%20OR%20%22ai%20lead%20generation%22%20OR%20%22community%20marketing%22%20OR%20%22customer%20acquisition%20reddit%22%20OR%20%22reddit%20sales%22&restrict_sr=1&t=week&limit=100
+
+## URL – Past Month (t=month) – default in Worker 5
+https://www.reddit.com/r/startups+entrepreneur+marketing+saas/search.rss?q=%22reddit%20leads%22%20OR%20%22find%20customers%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22reddit%20lead%20generation%22%20OR%20%22ai%20lead%20generation%22%20OR%20%22community%20marketing%22%20OR%20%22customer%20acquisition%20reddit%22%20OR%20%22reddit%20sales%22&restrict_sr=1&t=month&limit=100
+
+## URL – Past Year (t=year)
+https://www.reddit.com/r/startups+entrepreneur+marketing+saas/search.rss?q=%22reddit%20leads%22%20OR%20%22find%20customers%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22reddit%20lead%20generation%22%20OR%20%22ai%20lead%20generation%22%20OR%20%22community%20marketing%22%20OR%20%22customer%20acquisition%20reddit%22%20OR%20%22reddit%20sales%22&restrict_sr=1&t=year&limit=100
+
+---
+Copy one of the URLs above and paste it in your browser. You will get an RSS/XML feed; the number of <entry> elements is how many posts Reddit returned (max 100).

@@ -1,0 +1,44 @@
+# Reddit search URL for tryleadrabbit@gmail.com (leadrabbit)
+# Same URL format Worker 5 uses: multireddit + search.rss + quoted OR query + restrict_sr=1 + t=timeframe + limit=100
+
+## User data (from Supabase)
+Email: tryleadrabbit@gmail.com (user id 64059307-e822-4a05-acdb-fadfd511c3d8)
+
+Keywords (10):
+- Reddit lead generation
+- highintent buyers
+- automated lead alerts
+- AI monitoring
+- customer acquisition
+- sales on Reddit
+- Reddit marketing
+- lead generation
+- reddit automation
+- reddit mastering
+
+Subreddits (10, active, not hidden):
+- alphaandbetausers
+- b2bmarketing
+- entrepreneur
+- micro_saas
+- microsaas
+- roastmystartup
+- saas
+- sideproject
+- socialmediamarketing
+- webdev
+
+## Search query (as sent to Reddit, with quoted phrases)
+"reddit lead generation" OR "highintent buyers" OR "automated lead alerts" OR "ai monitoring" OR "customer acquisition" OR "sales on reddit" OR "reddit marketing" OR "lead generation" OR "reddit automation" OR "reddit mastering"
+
+## URL – Past Week (t=week)
+https://www.reddit.com/r/alphaandbetausers+b2bmarketing+entrepreneur+micro_saas+microsaas+roastmystartup+saas+sideproject+socialmediamarketing+webdev/search.rss?q=%22reddit%20lead%20generation%22%20OR%20%22highintent%20buyers%22%20OR%20%22automated%20lead%20alerts%22%20OR%20%22ai%20monitoring%22%20OR%20%22customer%20acquisition%22%20OR%20%22sales%20on%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22lead%20generation%22%20OR%20%22reddit%20automation%22%20OR%20%22reddit%20mastering%22&restrict_sr=1&t=week&limit=100
+
+## URL – Past Month (t=month) – default in Worker 5
+https://www.reddit.com/r/alphaandbetausers+b2bmarketing+entrepreneur+micro_saas+microsaas+roastmystartup+saas+sideproject+socialmediamarketing+webdev/search.rss?q=%22reddit%20lead%20generation%22%20OR%20%22highintent%20buyers%22%20OR%20%22automated%20lead%20alerts%22%20OR%20%22ai%20monitoring%22%20OR%20%22customer%20acquisition%22%20OR%20%22sales%20on%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22lead%20generation%22%20OR%20%22reddit%20automation%22%20OR%20%22reddit%20mastering%22&restrict_sr=1&t=month&limit=100
+
+## URL – Past Year (t=year)
+https://www.reddit.com/r/alphaandbetausers+b2bmarketing+entrepreneur+micro_saas+microsaas+roastmystartup+saas+sideproject+socialmediamarketing+webdev/search.rss?q=%22reddit%20lead%20generation%22%20OR%20%22highintent%20buyers%22%20OR%20%22automated%20lead%20alerts%22%20OR%20%22ai%20monitoring%22%20OR%20%22customer%20acquisition%22%20OR%20%22sales%20on%20reddit%22%20OR%20%22reddit%20marketing%22%20OR%20%22lead%20generation%22%20OR%20%22reddit%20automation%22%20OR%20%22reddit%20mastering%22&restrict_sr=1&t=year&limit=100
+
+---
+Copy one of the URLs above and paste it in your browser. You will get an RSS/XML feed; the number of <entry> elements is how many posts Reddit returned (max 100). Worker 5 then only saves posts that pass the keyword check in title/body.

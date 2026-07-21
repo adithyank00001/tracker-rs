@@ -1,0 +1,13 @@
+# Allow crawlers to index the site. Only private areas are blocked.
+User-agent: *
+Allow: /
+
+# Block private / authenticated pages (no indexing)
+Disallow: /dashboard
+Disallow: /dashboard/
+Disallow: /login
+Disallow: /onboarding
+Disallow: /onboarding/
+Disallow: /success
+
+# Public pages (/, /terms, /privacy, /refund-policy, /contact) are allowed.
